@@ -1,0 +1,13 @@
+{
+  "app": "Aegis Canvas",
+  "version": "1.0.0",
+  "channel": "stable",
+  "portableArtifact": "Aegis Canvas Portable",
+  "installerArtifact": "AegisCanvas-Setup.zip",
+  "entry": "Aegis Canvas.exe",
+  "updateLauncher": {
+    "family": "Aegis Desktop Utilities",
+    "backupSettingsKeyPrefix": "aegis-canvas",
+    "crashDumpDirectory": "%APPDATA%/Aegis Canvas/crashes"
+  }
+}
